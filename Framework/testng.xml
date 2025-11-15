@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="All Test Suite">
+    <parameter name="Environment" value="QA"/>
+<listeners>
+    <listener class-name="ecommerce.TestsComponents.Listeners"></listener>
+</listeners>
+    <test thread-count="1" verbose="2" preserve-order="true" name="D:\Projects\AutomationFramework\Framework">
+        <groups>
+            <run>
+                <include name="Login"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="ecommerce.Tests.LoginTest">
+                <methods>
+                    <include name="submitOrder"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
